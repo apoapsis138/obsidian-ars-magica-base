@@ -1,0 +1,93 @@
+/* Armarius world widgets: neighbour sheets, stories, regions and the Atlas.
+   Kept as a snippet beside the generated Armarius theme, which is not
+   hand-edited. Uses the theme's own colours (--am-*). */
+
+/* Facts, in the infobox */
+.am-facts { display: grid; grid-template-columns: max-content 1fr; column-gap: 0.8em; row-gap: 0.15em; font-size: 0.9em; }
+.am-facts-kind { grid-column: 1 / -1; font-variant: small-caps; letter-spacing: 0.06em; color: var(--am-label); display: flex; flex-wrap: wrap; gap: 0.4em; align-items: center; border-bottom: 1px solid var(--am-rule); padding-bottom: 0.2em; margin-bottom: 0.2em; }
+.am-fact { display: contents; }
+.am-fact-label { font-variant: small-caps; letter-spacing: 0.03em; color: var(--am-label); font-size: 0.92em; }
+.am-badge { display: inline-block; font-size: 0.8em; font-variant: normal; letter-spacing: 0; padding: 0 0.5em; border: 1px solid var(--am-rule); border-radius: 0.8em; color: var(--am-dim); margin-left: 0.3em; }
+.am-badge.is-secret { border-style: dashed; color: var(--am-rubric); }
+.am-badge.is-next, .am-badge.is-threat { border-color: var(--am-rubric); color: var(--am-rubric); }
+.am-badge.is-opportunity { border-color: var(--am-gilt); color: var(--am-gilt-text); }
+
+/* Standing: attitudes and favours */
+.am-standing { display: grid; gap: 0.7em; margin: 0.3em 0 1em; }
+.am-attitude-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.7em; }
+.am-attitude-who { font-weight: 600; min-width: 10em; }
+.am-attitude-word { font-style: italic; color: var(--am-label); }
+.am-meter { display: inline-flex; gap: 2px; }
+.am-meter-cell { width: 1.1em; height: 0.75em; border: 1px solid var(--am-rule); background: var(--am-surface); }
+.am-meter-cell.is-zero { border-color: var(--am-rule-strong); }
+.am-meter-cell.is-on.is-well { background: var(--am-success); }
+.am-meter-cell.is-on.is-ill { background: var(--am-error); }
+.am-meter-cell.is-on.is-even { background: var(--am-gilt); }
+.am-reasons { margin: 0.2em 0 0 0; }
+.am-reason-by { font-weight: 600; font-variant-numeric: tabular-nums; }
+.am-reason-by.is-well { color: var(--am-success); }
+.am-reason-by.is-ill { color: var(--am-error); }
+.am-favours { width: 100%; }
+.am-favours tr.is-repaid td { color: var(--am-dim); text-decoration: line-through; }
+
+/* Connections */
+.am-connections { display: grid; gap: 0.3em; margin: 0.3em 0 1em; }
+.am-chain-sep { color: var(--am-gilt-text); margin: 0 0.4em; }
+.am-links { margin: 0.2em 0 0; }
+
+/* Stories */
+.am-story { margin: 0.3em 0 1em; }
+.am-stages { margin: 0.8em 0 0; padding-left: 1.6em; }
+.am-stage { border-left: 3px solid var(--am-rule); padding: 0.3em 0.8em 0.5em; margin-bottom: 0.5em; background: var(--am-surface); }
+.am-stage.is-reached { border-left-color: var(--am-gilt); }
+.am-stage.is-next { border-left-color: var(--am-rubric); box-shadow: 0 0 0 1px var(--am-rule); }
+.am-stage-title { font-weight: 600; }
+.am-stage-line { margin-top: 0.2em; }
+.am-stage-line.is-chosen { font-weight: 600; }
+.am-stage.is-reached .am-stage-line:not(.is-chosen) { color: var(--am-dim); }
+
+/* The map: nested tiles, each in its realm's colour */
+.am-map { margin: 0.4em 0 0.6em; }
+.am-map-place { --am-realm: var(--am-rule-strong); border: 1px solid var(--am-rule); border-left: 4px solid var(--am-realm); background: color-mix(in srgb, var(--am-realm) 7%, var(--am-surface)); padding: 0.35em 0.6em 0.5em; }
+.am-map-place.is-region { border-top: 3px solid var(--am-gilt); background: var(--am-panel, var(--am-surface)); }
+.am-map-place.is-rumoured { border-style: dashed; opacity: 0.8; }
+.am-map-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5em; font-variant: small-caps; letter-spacing: 0.03em; }
+.am-map-place.is-region > .am-map-head { font-size: 1.15em; }
+.am-map-note { font-size: 0.85em; font-style: italic; color: var(--am-dim); font-variant: normal; }
+.am-map-inner { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.5em; margin-top: 0.4em; }
+.am-map.is-compact .am-map-inner { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 0.35em; }
+.am-map.is-compact .am-map-place { padding: 0.25em 0.45em 0.35em; font-size: 0.9em; }
+.am-map-marks { display: flex; flex-wrap: wrap; gap: 0.3em; margin-top: 0.3em; }
+.am-map-mark { display: inline-flex; align-items: center; gap: 0.3em; font-size: 0.85em; padding: 0 0.45em; border: 1px solid var(--am-rule); border-radius: 0.8em; background: var(--am-surface); cursor: pointer; }
+.am-map-mark.is-well { border-color: var(--am-success); }
+.am-map-mark.is-ill { border-color: var(--am-error); }
+.am-map-mark.is-secret { border-style: dashed; }
+.am-map-glyph { color: var(--am-gilt-text); }
+.am-map-legend { display: flex; flex-wrap: wrap; gap: 0.4em 1em; font-size: 0.85em; color: var(--am-label); margin-bottom: 1em; }
+
+/* Region lists and the feudal tree */
+.am-region-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8em; margin: 0.4em 0 1em; }
+.am-card-row.is-well .am-map-glyph, .am-answers li.is-well > .am-map-glyph { color: var(--am-success); }
+.am-card-row.is-ill .am-map-glyph, .am-answers li.is-ill > .am-map-glyph { color: var(--am-error); }
+.am-answers, .am-answers ul { list-style: none; padding-left: 1.2em; border-left: 1px solid var(--am-rule); }
+.am-answers { margin: 0.4em 0 1em; }
+
+/* The Atlas */
+.am-atlas { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1em; }
+.am-atlas-card { --am-realm: var(--am-gilt); }
+.am-atlas-counts { display: flex; flex-wrap: wrap; gap: 0.3em; margin: 0.3em 0; }
+.am-atlas-counts .am-badge { margin-left: 0; }
+
+/* Infobox layout: less dead space beside the box.
+   Sections run beside the infobox instead of waiting below it; wide
+   widgets (maps, card grids) still clear it. Region pages keep the
+   theme's clearing, since their map wants the full width. */
+.markdown-preview-view.armarius:not(.am-region) .el-h2 { clear: none; }
+.markdown-preview-view.armarius .block-language-dataviewjs:has(.am-map, .am-region-lists, .am-atlas) { clear: right; }
+.markdown-preview-view.armarius .block-language-dataviewjs,
+.markdown-preview-view.armarius .block-language-base,
+.markdown-preview-view.armarius .el-table { display: flow-root; }
+/* Label column sized to its labels, so values stop wrapping. */
+.callout[data-callout="infobox"] td:first-child { width: 1%; padding-right: 0.8em; }
+/* The page title already names the note: drop the repeat in the box. */
+body.show-inline-title .callout[data-callout="infobox"] .callout-content > h1 { display: none; }

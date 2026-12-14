@@ -1,0 +1,10 @@
+# Personal Obsidian window state & trash
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/

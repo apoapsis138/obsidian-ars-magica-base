@@ -1,0 +1,9 @@
+{
+  "attachmentFolderPath": "_attachments",
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "showInlineTitle": true,
+  "propertiesInDocument": "visible",
+  "readableLineLength": false,
+  "strictLineBreaks": false
+}

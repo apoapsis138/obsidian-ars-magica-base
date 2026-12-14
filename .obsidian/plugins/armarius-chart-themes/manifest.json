@@ -1,0 +1,8 @@
+{
+  "id": "armarius-chart-themes",
+  "name": "Armarius Chart Themes",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Apply the Armarius House palette to Charted Roots and covenant maps.",
+  "isDesktopOnly": false
+}

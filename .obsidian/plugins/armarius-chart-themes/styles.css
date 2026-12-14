@@ -1,0 +1,33 @@
+﻿/* Charted Roots assigns its palette inline. Keep its layout and use the live Armarius palette. */
+.armarius-lineage-chart .cr-fcv-chart-container.f3 {
+  background-color: var(--am-paper, var(--background-primary)) !important;
+  --background-color: var(--am-paper, var(--background-primary)) !important;
+  --text-color: var(--am-ink, var(--text-normal)) !important;
+  --link-color: var(--am-rule-strong, var(--text-muted)) !important;
+  --female-color: var(--am-surface, var(--background-secondary)) !important;
+  --male-color: var(--am-surface, var(--background-secondary)) !important;
+  --nonbinary-color: var(--am-surface, var(--background-secondary)) !important;
+  --genderless-color: var(--am-surface, var(--background-secondary)) !important;
+}
+
+.armarius-lineage-chart .cr-fcv-chart-container.f3 .card-main-outline {
+  stroke: var(--am-rubric, var(--interactive-accent));
+}
+
+body:not(.am-no-family-fonts) .armarius-lineage-chart .cr-fcv-chart-container.f3 {
+  font-family: var(--am-heading-font, var(--font-interface));
+}
+
+body:not(.am-no-paper) .armarius-lineage-chart .cr-fcv-chart-container.f3 {
+  background-image: var(--am-paper-img, none);
+  background-size: var(--am-paper-size, auto);
+}
+
+.armarius-covenant-canvas {
+  --canvas-background: var(--am-paper, var(--background-primary));
+  --canvas-card-label-color: var(--am-ink, var(--text-normal));
+}
+
+.armarius-covenant-canvas .canvas-node-container {
+  background-color: var(--am-surface, var(--background-primary));
+}

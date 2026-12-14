@@ -1,0 +1,111 @@
+{
+  "data_version": 2,
+  "command_timeout": 5,
+  "templates_folder": "_templates",
+  "templates_pairs": [],
+  "trigger_on_file_creation_mode": "folder",
+  "auto_jump_to_cursor": true,
+  "jump_to_cursor_after_file_name": false,
+  "shell_path": "",
+  "user_scripts_folder": "_templates/scripts",
+  "folder_templates": [
+    {
+      "folder": "Characters/Magi",
+      "template": "_templates/Magus.md"
+    },
+    {
+      "folder": "Characters/Companions",
+      "template": "_templates/Companion.md"
+    },
+    {
+      "folder": "Characters/Grogs",
+      "template": "_templates/Grog.md"
+    },
+    {
+      "folder": "Covenants",
+      "template": "_templates/Covenant.md"
+    },
+    {
+      "folder": "Laboratories",
+      "template": "_templates/Laboratory.md"
+    },
+    {
+      "folder": "Places",
+      "template": "_templates/Place.md"
+    },
+    {
+      "folder": "Neighbours/Towns",
+      "template": "_templates/Town.md"
+    },
+    {
+      "folder": "Neighbours/Lords",
+      "template": "_templates/Lord.md"
+    },
+    {
+      "folder": "Neighbours/Church",
+      "template": "_templates/Church.md"
+    },
+    {
+      "folder": "Neighbours/Universities",
+      "template": "_templates/University.md"
+    },
+    {
+      "folder": "Neighbours/Customs",
+      "template": "_templates/Custom.md"
+    },
+    {
+      "folder": "Neighbours/Factions",
+      "template": "_templates/Faction.md"
+    },
+    {
+      "folder": "Creatures",
+      "template": "_templates/Creature.md"
+    },
+    {
+      "folder": "Library/Books",
+      "template": "_templates/Book.md"
+    },
+    {
+      "folder": "Library/Spells",
+      "template": "_templates/Spell.md"
+    },
+    {
+      "folder": "Enchanted Devices",
+      "template": "_templates/Enchanted Device.md"
+    },
+    {
+      "folder": "Tribunal",
+      "template": "_templates/Tribunal.md"
+    },
+    {
+      "folder": "Tribunal/Cases",
+      "template": "_templates/Tribunal Case.md"
+    },
+    {
+      "folder": "Play/Sessions",
+      "template": "_templates/Session.md"
+    },
+    {
+      "folder": "Play/Stories",
+      "template": "_templates/Story.md"
+    },
+    {
+      "folder": "Play/Handouts",
+      "template": "_templates/Handout.md"
+    },
+    {
+      "folder": "Play/Seasons",
+      "template": "_templates/Season.md"
+    }
+  ],
+  "file_templates": [],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    "_templates/New Saga Entry.md",
+    "_templates/Session.md"
+  ],
+  "startup_templates": [],
+  "intellisense_render": 1,
+  "ignore_folders_on_creation": []
+}

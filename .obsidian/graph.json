@@ -1,0 +1,86 @@
+{
+  "collapse-filter": true,
+  "search": "-path:Library/Spells",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#ars/magus",
+      "color": {
+        "a": 1,
+        "rgb": 15113984
+      }
+    },
+    {
+      "query": "tag:#ars/companion OR tag:#ars/grog",
+      "color": {
+        "a": 1,
+        "rgb": 15787074
+      }
+    },
+    {
+      "query": "tag:#ars/covenant",
+      "color": {
+        "a": 1,
+        "rgb": 29362
+      }
+    },
+    {
+      "query": "tag:#ars/place",
+      "color": {
+        "a": 1,
+        "rgb": 5682409
+      }
+    },
+    {
+      "query": "tag:#ars/creature",
+      "color": {
+        "a": 1,
+        "rgb": 13400487
+      }
+    },
+    {
+      "query": "tag:#ars/threat",
+      "color": {
+        "a": 1,
+        "rgb": 0
+      }
+    },
+    {
+      "query": "tag:#ars/spell",
+      "color": {
+        "a": 1,
+        "rgb": 10066329
+      }
+    },
+    {
+      "query": "tag:#ars/book",
+      "color": {
+        "a": 1,
+        "rgb": 40563
+      }
+    },
+    {
+      "query": "tag:#ars/lord OR tag:#ars/town OR tag:#ars/church OR tag:#ars/faction",
+      "color": {
+        "a": 1,
+        "rgb": 13983232
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": true
+}

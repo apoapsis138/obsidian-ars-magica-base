@@ -1,0 +1,33 @@
+{
+  "version": 5,
+  "homepages": {
+    "Main Homepage": {
+      "version": 5,
+      "separateMobile": false,
+      "homepages": {
+        "Main Homepage": {
+          "value": "Home",
+          "kind": "File",
+          "openOnStartup": true,
+          "openMode": "Replace all open notes",
+          "manualOpenMode": "Keep open notes",
+          "view": "Reading view",
+          "revertView": true,
+          "openWhenEmpty": false,
+          "openOnNewTab": false,
+          "refreshDataview": true,
+          "autoCreate": false,
+          "autoScroll": false,
+          "pin": false,
+          "commands": [],
+          "alwaysApply": false,
+          "hideReleaseNotes": false
+        }
+      },
+      "value": "Home.md",
+      "kind": "File",
+      "commands": []
+    }
+  },
+  "separateMobile": false
+}

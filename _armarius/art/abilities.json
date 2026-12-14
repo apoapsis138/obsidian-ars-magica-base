@@ -1,0 +1,1078 @@
+{
+ "(faerie) summoning": {
+  "category": "Supernatural",
+  "mark": "ab_faerie_summoning"
+ },
+ "ablating": {
+  "category": "Hedge Art",
+  "mark": "ab_ablating"
+ },
+ "adjuration": {
+  "category": "Supernatural",
+  "mark": "ab_adjuration"
+ },
+ "alala": {
+  "category": "Hedge Art",
+  "mark": "ab_alala"
+ },
+ "algiz": {
+  "category": "Hedge Art",
+  "mark": "ab_algiz"
+ },
+ "aloe magic": {
+  "category": "Supernatural",
+  "mark": "ab_aloe_magic"
+ },
+ "amazonia lore": {
+  "category": "General",
+  "mark": "ab_amazonia_lore"
+ },
+ "amazonian chant": {
+  "category": "Academic",
+  "mark": "ab_amazonian_chant"
+ },
+ "amazonian cult lore": {
+  "category": "Arcane",
+  "mark": "ab_amazonian_cult_lore"
+ },
+ "amazonian spellcraft": {
+  "category": "Arcane",
+  "mark": "ab_amazonian_spellcraft"
+ },
+ "animal handling": {
+  "category": "General",
+  "mark": "ab_animal_handling"
+ },
+ "animal healing": {
+  "category": "Supernatural",
+  "mark": "ab_animal_healing"
+ },
+ "animal ken": {
+  "category": "Supernatural",
+  "mark": "ab_animal_ken"
+ },
+ "animo": {
+  "category": "Supernatural",
+  "mark": "ab_animo"
+ },
+ "ansuz": {
+  "category": "Hedge Art",
+  "mark": "ab_ansuz"
+ },
+ "api": {
+  "category": "Hedge Art",
+  "mark": "ab_api"
+ },
+ "area lore": {
+  "category": "General",
+  "mark": "ab_area_lore"
+ },
+ "area lore: {region}": {
+  "category": "General",
+  "mark": "ab_area_lore"
+ },
+ "ars notoria": {
+  "category": "Supernatural",
+  "mark": "ab_ars_notoria"
+ },
+ "art of memory": {
+  "category": "Academic",
+  "mark": "ab_art_of_memory"
+ },
+ "artes liberales": {
+  "category": "Academic",
+  "mark": "ab_artes_liberales"
+ },
+ "athletics": {
+  "category": "General",
+  "mark": "ab_athletics"
+ },
+ "awareness": {
+  "category": "General",
+  "mark": "ab_awareness"
+ },
+ "ban": {
+  "category": "Hedge Art",
+  "mark": "ab_ban"
+ },
+ "banishing": {
+  "category": "Supernatural",
+  "mark": "ab_banishing"
+ },
+ "bargain": {
+  "category": "General",
+  "mark": "ab_bargain"
+ },
+ "beguile": {
+  "category": "Supernatural",
+  "mark": "ab_beguile"
+ },
+ "berkanan": {
+  "category": "Hedge Art",
+  "mark": "ab_berkanan"
+ },
+ "binding": {
+  "category": "Hedge Art",
+  "mark": "ab_binding"
+ },
+ "blessing": {
+  "category": "Supernatural",
+  "mark": "ab_blessing_holy"
+ },
+ "bonding": {
+  "category": "Supernatural",
+  "mark": "ab_bonding"
+ },
+ "bows": {
+  "category": "Martial",
+  "mark": "ab_bows"
+ },
+ "brawl": {
+  "category": "General",
+  "mark": "ab_brawl"
+ },
+ "canaanite necromancy": {
+  "category": "Supernatural",
+  "mark": "ab_canaanite_necromancy"
+ },
+ "captivating": {
+  "category": "Supernatural",
+  "mark": "ab_captivating"
+ },
+ "carouse": {
+  "category": "General",
+  "mark": "ab_carouse"
+ },
+ "ceremony": {
+  "category": "Supernatural",
+  "mark": "ab_ceremony"
+ },
+ "charm": {
+  "category": "General",
+  "mark": "ab_charm"
+ },
+ "chirurgy": {
+  "category": "General",
+  "mark": "ab_chirurgy"
+ },
+ "chthonic magic": {
+  "category": "Supernatural",
+  "mark": "ab_chthonic_magic"
+ },
+ "cinnabar magic": {
+  "category": "Supernatural",
+  "mark": "ab_cinnabar_magic"
+ },
+ "civil and canon law": {
+  "category": "Academic",
+  "mark": "ab_civil_and_canon_law"
+ },
+ "code of hermes": {
+  "category": "Arcane",
+  "mark": "ab_code_of_hermes"
+ },
+ "commanding": {
+  "category": "Hedge Art",
+  "mark": "ab_commanding"
+ },
+ "common law": {
+  "category": "Academic",
+  "mark": "ab_common_law"
+ },
+ "comprehend magic": {
+  "category": "Supernatural",
+  "mark": "ab_comprehend_magic"
+ },
+ "concentration": {
+  "category": "General",
+  "mark": "ab_concentration"
+ },
+ "conjure": {
+  "category": "Supernatural",
+  "mark": "ab_conjure"
+ },
+ "consumption": {
+  "category": "Hedge Art",
+  "mark": "ab_consumption"
+ },
+ "control fertility": {
+  "category": "Supernatural",
+  "mark": "ab_control_fertility"
+ },
+ "corpse magic": {
+  "category": "Supernatural",
+  "mark": "ab_corpse_magic"
+ },
+ "corruption": {
+  "category": "Supernatural",
+  "mark": "ab_corruption"
+ },
+ "craft": {
+  "category": "General",
+  "mark": "ab_craft"
+ },
+ "craft amulets": {
+  "category": "Supernatural",
+  "mark": "ab_craft_amulets"
+ },
+ "craft: {craft}": {
+  "category": "General",
+  "mark": "ab_craft"
+ },
+ "crafter's healing": {
+  "category": "Supernatural",
+  "mark": "ab_crafters_healing"
+ },
+ "curse-throwing": {
+  "category": "Supernatural",
+  "mark": "ab_curse_throwing"
+ },
+ "cursing": {
+  "category": "Supernatural",
+  "mark": "ab_cursing"
+ },
+ "dagaz": {
+  "category": "Hedge Art",
+  "mark": "ab_dagaz"
+ },
+ "dead language": {
+  "category": "Academic",
+  "mark": "ab_dead_language"
+ },
+ "dead language: {language}": {
+  "category": "Academic",
+  "mark": "ab_dead_language"
+ },
+ "debauchery": {
+  "category": "Hedge Art",
+  "mark": "ab_debauchery"
+ },
+ "defixio lore": {
+  "category": "Supernatural",
+  "mark": "ab_defixio_lore"
+ },
+ "diablerie": {
+  "category": "Hedge Art",
+  "mark": "ab_diablerie"
+ },
+ "disjunction": {
+  "category": "Supernatural",
+  "mark": "ab_disjunction"
+ },
+ "dislocation": {
+  "category": "Supernatural",
+  "mark": "ab_dislocation"
+ },
+ "dismay": {
+  "category": "Supernatural",
+  "mark": "ab_dismay"
+ },
+ "dismissal": {
+  "category": "Supernatural",
+  "mark": "ab_dismissal"
+ },
+ "dismissing": {
+  "category": "Supernatural",
+  "mark": "ab_dismissing"
+ },
+ "dissidence": {
+  "category": "Supernatural",
+  "mark": "ab_dissidence"
+ },
+ "dissolution": {
+  "category": "Supernatural",
+  "mark": "ab_dissolution"
+ },
+ "dominion lore": {
+  "category": "Arcane",
+  "mark": "ab_dominion_lore"
+ },
+ "dowsing": {
+  "category": "Supernatural",
+  "mark": "ab_dowsing"
+ },
+ "dream": {
+  "category": "Supernatural",
+  "mark": "ab_dream"
+ },
+ "dream interpretation": {
+  "category": "Supernatural",
+  "mark": "ab_dream_interpretation"
+ },
+ "ecstatic magic": {
+  "category": "Supernatural",
+  "mark": "ab_ecstatic_magic"
+ },
+ "effusion": {
+  "category": "Hedge Art",
+  "mark": "ab_effusion"
+ },
+ "ehwaz": {
+  "category": "Hedge Art",
+  "mark": "ab_ehwaz"
+ },
+ "elementalist air": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_air"
+ },
+ "elementalist controlling": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_controlling"
+ },
+ "elementalist divining": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_divining"
+ },
+ "elementalist earth": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_earth"
+ },
+ "elementalist fire": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_fire"
+ },
+ "elementalist refining": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_refining"
+ },
+ "elementalist summoning": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_summoning"
+ },
+ "elementalist water": {
+  "category": "Hedge Art",
+  "mark": "ab_elementalist_water"
+ },
+ "embitterment": {
+  "category": "Supernatural",
+  "mark": "ab_embitterment"
+ },
+ "emotion theft": {
+  "category": "Supernatural",
+  "mark": "ab_emotion_theft"
+ },
+ "empathy": {
+  "category": "Supernatural",
+  "mark": "ab_empathy"
+ },
+ "enchanting": {
+  "category": "Supernatural",
+  "mark": "ab_enchanting"
+ },
+ "enchanting: {performance}": {
+  "category": "Supernatural",
+  "mark": "ab_enchanting"
+ },
+ "enchantment": {
+  "category": "Supernatural",
+  "mark": "ab_enchantment"
+ },
+ "enigmatic wisdom": {
+  "category": "Arcane",
+  "mark": "ab_enigmatic_wisdom"
+ },
+ "entrancement": {
+  "category": "Supernatural",
+  "mark": "ab_entrancement"
+ },
+ "etiquette": {
+  "category": "General",
+  "mark": "ab_etiquette"
+ },
+ "evocation": {
+  "category": "Supernatural",
+  "mark": "ab_evocation"
+ },
+ "faerie lore": {
+  "category": "Arcane",
+  "mark": "ab_faerie_lore"
+ },
+ "faerie magic": {
+  "category": "Arcane",
+  "mark": "ab_faerie_magic"
+ },
+ "fehu": {
+  "category": "Hedge Art",
+  "mark": "ab_fehu"
+ },
+ "fertility lore": {
+  "category": "Arcane",
+  "mark": "ab_fertility_lore"
+ },
+ "finesse": {
+  "category": "Arcane",
+  "mark": "ab_finesse"
+ },
+ "flight": {
+  "category": "Supernatural",
+  "mark": "ab_flight"
+ },
+ "foe": {
+  "category": "Hedge Art",
+  "mark": "ab_foe"
+ },
+ "foe: {foe}": {
+  "category": "Hedge Art",
+  "mark": "ab_foe"
+ },
+ "folk ken": {
+  "category": "General",
+  "mark": "ab_folk_ken"
+ },
+ "folk witch magic theory": {
+  "category": "Arcane",
+  "mark": "ab_folk_witch_magic_theory"
+ },
+ "font of knowledge": {
+  "category": "Supernatural",
+  "mark": "ab_font_of_knowledge"
+ },
+ "forest lore": {
+  "category": "Arcane",
+  "mark": "ab_forest_lore"
+ },
+ "fortunam": {
+  "category": "Hedge Art",
+  "mark": "ab_fortunam"
+ },
+ "gebo": {
+  "category": "Hedge Art",
+  "mark": "ab_gebo"
+ },
+ "gematria": {
+  "category": "Supernatural",
+  "mark": "ab_gematria"
+ },
+ "geomancy": {
+  "category": "Supernatural",
+  "mark": "ab_geomancy"
+ },
+ "grant": {
+  "category": "Supernatural",
+  "mark": "ab_grant"
+ },
+ "great weapon": {
+  "category": "Martial",
+  "mark": "ab_great_weapon"
+ },
+ "gruagach blessing": {
+  "category": "Hedge Art",
+  "mark": "ab_gruagach_blessing"
+ },
+ "gruagach curse": {
+  "category": "Hedge Art",
+  "mark": "ab_gruagach_curse"
+ },
+ "gruagach give": {
+  "category": "Hedge Art",
+  "mark": "ab_gruagach_give"
+ },
+ "gruagach shape": {
+  "category": "Hedge Art",
+  "mark": "ab_gruagach_shape"
+ },
+ "gruagach take": {
+  "category": "Hedge Art",
+  "mark": "ab_gruagach_take"
+ },
+ "gruagach vision": {
+  "category": "Hedge Art",
+  "mark": "ab_gruagach_vision"
+ },
+ "guile": {
+  "category": "General",
+  "mark": "ab_guile"
+ },
+ "hagalaz": {
+  "category": "Hedge Art",
+  "mark": "ab_hagalaz"
+ },
+ "healing": {
+  "category": "Supernatural",
+  "mark": "ab_healing"
+ },
+ "heartbeast": {
+  "category": "Arcane",
+  "mark": "ab_heartbeast"
+ },
+ "hermetic viresculture": {
+  "category": "Supernatural",
+  "mark": "ab_hermetic_viresculture"
+ },
+ "hex": {
+  "category": "Supernatural",
+  "mark": "ab_hex"
+ },
+ "holy magic": {
+  "category": "Supernatural",
+  "mark": "ab_holy_magic"
+ },
+ "holy music": {
+  "category": "Supernatural",
+  "mark": "ab_holy_music"
+ },
+ "hunt": {
+  "category": "General",
+  "mark": "ab_hunt"
+ },
+ "hymn azai": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_azai"
+ },
+ "hymn eloure": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_eloure"
+ },
+ "hymn iaó": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_iao"
+ },
+ "hymn pentiterouni": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_pentiterouni"
+ },
+ "hymn psyrinpheu": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_psyrinpheu"
+ },
+ "hymn semesilam": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_semesilam"
+ },
+ "hymn óai": {
+  "category": "Supernatural",
+  "mark": "ab_hymn_oai"
+ },
+ "ihwaz": {
+  "category": "Hedge Art",
+  "mark": "ab_ihwaz"
+ },
+ "incantation": {
+  "category": "Hedge Art",
+  "mark": "ab_incantation"
+ },
+ "induction": {
+  "category": "Supernatural",
+  "mark": "ab_induction"
+ },
+ "infernal lore": {
+  "category": "Arcane",
+  "mark": "ab_infernal_lore"
+ },
+ "ingwaz": {
+  "category": "Hedge Art",
+  "mark": "ab_ingwaz"
+ },
+ "intervention": {
+  "category": "Supernatural",
+  "mark": "ab_intervention"
+ },
+ "intrigue": {
+  "category": "General",
+  "mark": "ab_intrigue"
+ },
+ "invocation": {
+  "category": "Supernatural",
+  "mark": "ab_invocation"
+ },
+ "isa": {
+  "category": "Hedge Art",
+  "mark": "ab_isa"
+ },
+ "islamic law": {
+  "category": "Academic",
+  "mark": "ab_islamic_law"
+ },
+ "jera": {
+  "category": "Hedge Art",
+  "mark": "ab_jera"
+ },
+ "jotnar": {
+  "category": "Arcane",
+  "mark": "ab_jotnar"
+ },
+ "judaic lore": {
+  "category": "General",
+  "mark": "ab_judaic_lore"
+ },
+ "kabbalah": {
+  "category": "Supernatural",
+  "mark": "ab_kabbalah"
+ },
+ "kardia": {
+  "category": "Hedge Art",
+  "mark": "ab_kardia"
+ },
+ "kauno": {
+  "category": "Hedge Art",
+  "mark": "ab_kauno"
+ },
+ "koldovali theory": {
+  "category": "Arcane",
+  "mark": "ab_koldovali_theory"
+ },
+ "laguz": {
+  "category": "Hedge Art",
+  "mark": "ab_laguz"
+ },
+ "leadership": {
+  "category": "General",
+  "mark": "ab_leadership"
+ },
+ "legerdemain": {
+  "category": "General",
+  "mark": "ab_legerdemain"
+ },
+ "link the rent path": {
+  "category": "Arcane",
+  "mark": "ab_link_the_rent_path"
+ },
+ "living language": {
+  "category": "General",
+  "mark": "ab_living_language"
+ },
+ "living language: {language}": {
+  "category": "General",
+  "mark": "ab_living_language"
+ },
+ "ma'at": {
+  "category": "Hedge Art",
+  "mark": "ab_maat"
+ },
+ "magic lore": {
+  "category": "Arcane",
+  "mark": "ab_magic_lore"
+ },
+ "magic sensitivity": {
+  "category": "Supernatural",
+  "mark": "ab_magic_sensitivity"
+ },
+ "magic theory": {
+  "category": "Arcane",
+  "mark": "ab_magic_theory"
+ },
+ "magicam": {
+  "category": "Hedge Art",
+  "mark": "ab_magicam"
+ },
+ "malediction": {
+  "category": "Hedge Art",
+  "mark": "ab_malediction"
+ },
+ "mannaz": {
+  "category": "Hedge Art",
+  "mark": "ab_mannaz"
+ },
+ "mechanica of heron": {
+  "category": "Supernatural",
+  "mark": "ab_mechanica_of_heron"
+ },
+ "medicine": {
+  "category": "Academic",
+  "mark": "ab_medicine"
+ },
+ "meditation": {
+  "category": "Supernatural",
+  "mark": "ab_meditation"
+ },
+ "merkavah": {
+  "category": "Supernatural",
+  "mark": "ab_merkavah"
+ },
+ "music": {
+  "category": "General",
+  "mark": "ab_music"
+ },
+ "myrrh magic": {
+  "category": "Supernatural",
+  "mark": "ab_myrrh_magic"
+ },
+ "mystery cult lore": {
+  "category": "General",
+  "mark": "ab_mystery_cult_lore"
+ },
+ "mystery cult lore: {cult}": {
+  "category": "General",
+  "mark": "ab_mystery_cult_lore"
+ },
+ "mythic alchemy": {
+  "category": "Supernatural",
+  "mark": "ab_mythic_alchemy"
+ },
+ "mythic herbalism": {
+  "category": "Supernatural",
+  "mark": "ab_mythic_herbalism"
+ },
+ "naudiz": {
+  "category": "Hedge Art",
+  "mark": "ab_naudiz"
+ },
+ "nux": {
+  "category": "Hedge Art",
+  "mark": "ab_nux"
+ },
+ "olibanum magic": {
+  "category": "Supernatural",
+  "mark": "ab_olibanum_magic"
+ },
+ "organization lore": {
+  "category": "General",
+  "mark": "ab_organization_lore"
+ },
+ "organization lore: {organization}": {
+  "category": "General",
+  "mark": "ab_organization_lore"
+ },
+ "othila": {
+  "category": "Hedge Art",
+  "mark": "ab_othila"
+ },
+ "papaios": {
+  "category": "Hedge Art",
+  "mark": "ab_papaios"
+ },
+ "parma magica": {
+  "category": "Arcane",
+  "mark": "ab_parma_magica"
+ },
+ "penetration": {
+  "category": "Arcane",
+  "mark": "ab_penetration"
+ },
+ "persona": {
+  "category": "Supernatural",
+  "mark": "ab_persona"
+ },
+ "perth": {
+  "category": "Hedge Art",
+  "mark": "ab_perth"
+ },
+ "phantasm": {
+  "category": "Hedge Art",
+  "mark": "ab_phantasm"
+ },
+ "philosophiae": {
+  "category": "Academic",
+  "mark": "ab_philosophiae"
+ },
+ "pictish": {
+  "category": "Arcane",
+  "mark": "ab_pictish"
+ },
+ "portage": {
+  "category": "Supernatural",
+  "mark": "ab_portage"
+ },
+ "premonitions": {
+  "category": "Supernatural",
+  "mark": "ab_premonitions"
+ },
+ "profession": {
+  "category": "General",
+  "mark": "ab_profession"
+ },
+ "profession: {profession}": {
+  "category": "General",
+  "mark": "ab_profession"
+ },
+ "psychomachia": {
+  "category": "Hedge Art",
+  "mark": "ab_psychomachia"
+ },
+ "purity": {
+  "category": "Supernatural",
+  "mark": "ab_purity"
+ },
+ "rabbinic law": {
+  "category": "Academic",
+  "mark": "ab_rabbinic_law"
+ },
+ "raido": {
+  "category": "Hedge Art",
+  "mark": "ab_raido"
+ },
+ "ride": {
+  "category": "General",
+  "mark": "ab_ride"
+ },
+ "rune magic": {
+  "category": "Arcane",
+  "mark": "ab_rune_magic"
+ },
+ "saint's aid": {
+  "category": "Supernatural",
+  "mark": "ab_saints_aid"
+ },
+ "salutem": {
+  "category": "Hedge Art",
+  "mark": "ab_salutem"
+ },
+ "school of boreas": {
+  "category": "Hedge Art",
+  "mark": "ab_school_of_boreas"
+ },
+ "school of prometheus": {
+  "category": "Hedge Art",
+  "mark": "ab_school_of_prometheus"
+ },
+ "school of the naiads": {
+  "category": "Hedge Art",
+  "mark": "ab_school_of_the_naiads"
+ },
+ "school of the stones": {
+  "category": "Hedge Art",
+  "mark": "ab_school_of_the_stones"
+ },
+ "school of the sylvan dryads": {
+  "category": "Hedge Art",
+  "mark": "ab_school_of_the_sylvan_dryads"
+ },
+ "school of the vigilant bees": {
+  "category": "Hedge Art",
+  "mark": "ab_school_of_the_vigilant_bees"
+ },
+ "scry": {
+  "category": "Hedge Art",
+  "mark": "ab_scry"
+ },
+ "second sight": {
+  "category": "Supernatural",
+  "mark": "ab_second_sight"
+ },
+ "sense holiness and unholiness": {
+  "category": "Supernatural",
+  "mark": "ab_sense_holiness_and_unholiness"
+ },
+ "sense passions": {
+  "category": "Supernatural",
+  "mark": "ab_sense_passions"
+ },
+ "set the stones of the via": {
+  "category": "Arcane",
+  "mark": "ab_set_the_stones_of_the_via"
+ },
+ "settut divination": {
+  "category": "Supernatural",
+  "mark": "ab_settut_divination"
+ },
+ "shapeshifter": {
+  "category": "Supernatural",
+  "mark": "ab_shapeshifter"
+ },
+ "sihr": {
+  "category": "Supernatural",
+  "mark": "ab_sihr"
+ },
+ "single weapon": {
+  "category": "Martial",
+  "mark": "ab_single_weapon"
+ },
+ "sjonhverfing": {
+  "category": "Supernatural",
+  "mark": "ab_sjonhverfing"
+ },
+ "slay": {
+  "category": "Hedge Art",
+  "mark": "ab_slay"
+ },
+ "soban alchemy": {
+  "category": "Supernatural",
+  "mark": "ab_soban_alchemy"
+ },
+ "solomonic alchemy": {
+  "category": "Hedge Art",
+  "mark": "ab_solomonic_alchemy"
+ },
+ "solomonic astrology": {
+  "category": "Hedge Art",
+  "mark": "ab_solomonic_astrology"
+ },
+ "solomonic physic": {
+  "category": "Hedge Art",
+  "mark": "ab_solomonic_physic"
+ },
+ "solomonic storytelling": {
+  "category": "Hedge Art",
+  "mark": "ab_solomonic_storytelling"
+ },
+ "solomonic travel": {
+  "category": "Hedge Art",
+  "mark": "ab_solomonic_travel"
+ },
+ "soma": {
+  "category": "Hedge Art",
+  "mark": "ab_soma"
+ },
+ "sortes virgilianae": {
+  "category": "Supernatural",
+  "mark": "ab_sortes_virgilianae"
+ },
+ "sowilo": {
+  "category": "Hedge Art",
+  "mark": "ab_sowilo"
+ },
+ "spadomur": {
+  "category": "Supernatural",
+  "mark": "ab_spadomur"
+ },
+ "stealth": {
+  "category": "General",
+  "mark": "ab_stealth"
+ },
+ "storm calling": {
+  "category": "Supernatural",
+  "mark": "ab_storm_calling"
+ },
+ "storm fighting": {
+  "category": "Supernatural",
+  "mark": "ab_storm_fighting"
+ },
+ "storm riding": {
+  "category": "Supernatural",
+  "mark": "ab_storm_riding"
+ },
+ "storm's eye": {
+  "category": "Supernatural",
+  "mark": "ab_storms_eye"
+ },
+ "succurro": {
+  "category": "Hedge Art",
+  "mark": "ab_succurro"
+ },
+ "summon animals": {
+  "category": "Supernatural",
+  "mark": "ab_summon_animals"
+ },
+ "summoning": {
+  "category": "Hedge Art",
+  "mark": "ab_summoning"
+ },
+ "survival": {
+  "category": "General",
+  "mark": "ab_survival"
+ },
+ "swim": {
+  "category": "General",
+  "mark": "ab_swim"
+ },
+ "teaching": {
+  "category": "General",
+  "mark": "ab_teaching"
+ },
+ "theology: christian": {
+  "category": "Academic",
+  "mark": "ab_theology_christian"
+ },
+ "theology: islam": {
+  "category": "Academic",
+  "mark": "ab_theology_islam"
+ },
+ "theology: judaism": {
+  "category": "Academic",
+  "mark": "ab_theology_judaism"
+ },
+ "theology: pagan": {
+  "category": "Academic",
+  "mark": "ab_theology_pagan"
+ },
+ "theology: zoroastrian": {
+  "category": "Academic",
+  "mark": "ab_theology_zoroastrian"
+ },
+ "threads of fate": {
+  "category": "Supernatural",
+  "mark": "ab_threads_of_fate"
+ },
+ "thrown weapon": {
+  "category": "Martial",
+  "mark": "ab_thrown_weapon"
+ },
+ "thurisaz": {
+  "category": "Hedge Art",
+  "mark": "ab_thurisaz"
+ },
+ "tiwaz": {
+  "category": "Hedge Art",
+  "mark": "ab_tiwaz"
+ },
+ "transcendence": {
+  "category": "Supernatural",
+  "mark": "ab_transcendence"
+ },
+ "tueor": {
+  "category": "Hedge Art",
+  "mark": "ab_tueor"
+ },
+ "understanding": {
+  "category": "Supernatural",
+  "mark": "ab_understanding"
+ },
+ "uruz": {
+  "category": "Hedge Art",
+  "mark": "ab_uruz"
+ },
+ "valgaldrar": {
+  "category": "Supernatural",
+  "mark": "ab_valgaldrar"
+ },
+ "virgilian rite": {
+  "category": "Hedge Art",
+  "mark": "ab_virgilian_rite_rite"
+ },
+ "virgilian rite: {rite}": {
+  "category": "Hedge Art",
+  "mark": "ab_virgilian_rite_rite"
+ },
+ "virgilian theory": {
+  "category": "Arcane",
+  "mark": "ab_virgilian_theory"
+ },
+ "vulnero": {
+  "category": "Hedge Art",
+  "mark": "ab_vulnero"
+ },
+ "warding": {
+  "category": "Supernatural",
+  "mark": "ab_warding"
+ },
+ "ware": {
+  "category": "Supernatural",
+  "mark": "ab_ware"
+ },
+ "weal": {
+  "category": "Supernatural",
+  "mark": "ab_weal"
+ },
+ "whistle up the wind": {
+  "category": "Supernatural",
+  "mark": "ab_whistle_up_the_wind"
+ },
+ "wilderness sense": {
+  "category": "Supernatural",
+  "mark": "ab_wilderness_sense"
+ },
+ "wildfire": {
+  "category": "Supernatural",
+  "mark": "ab_wildfire"
+ },
+ "winter's breath": {
+  "category": "Supernatural",
+  "mark": "ab_winters_breath"
+ },
+ "woe": {
+  "category": "Supernatural",
+  "mark": "ab_woe"
+ },
+ "wonders": {
+  "category": "Supernatural",
+  "mark": "ab_wonders"
+ },
+ "wunjo": {
+  "category": "Hedge Art",
+  "mark": "ab_wunjo"
+ },
+ "zoi": {
+  "category": "Hedge Art",
+  "mark": "ab_zoi"
+ }
+}

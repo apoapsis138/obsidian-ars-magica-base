@@ -1,0 +1,77 @@
+{
+  "confirmDeletion": true,
+  "showAddCommand": false,
+  "debug": false,
+  "editorMenu": [],
+  "fileMenu": [],
+  "leftRibbon": [
+    {
+      "id": "templater-obsidian:_templates/New Saga Entry.md",
+      "icon": "feather",
+      "name": "New Saga Entry",
+      "mode": "any"
+    },
+    {
+      "id": "templater-obsidian:_templates/Session.md",
+      "icon": "calendar-plus",
+      "name": "New Session",
+      "mode": "any"
+    },
+    {
+      "id": "templater-obsidian:create-new-note-from-template",
+      "icon": "lucide-book",
+      "name": "New Book",
+      "mode": "any"
+    },
+    {
+      "id": "homepage:open-homepage",
+      "icon": "castle",
+      "name": "Home",
+      "mode": "any"
+    },
+    {
+      "id": "dataview:dataview-force-refresh-views",
+      "icon": "refresh-cw",
+      "name": "Refresh widgets",
+      "mode": "any"
+    },
+    {
+      "id": "theme:toggle-light-dark",
+      "icon": "lucide-sun-moon",
+      "name": "Toggle light/dark mode",
+      "mode": "any"
+    },
+    {
+      "id": "obsidian-style-settings:show-style-settings-leaf",
+      "icon": "lucide-stars",
+      "name": "Style Settings: Show style settings view",
+      "mode": "any"
+    }
+  ],
+  "rightRibbon": [],
+  "titleBar": [],
+  "statusBar": [],
+  "pageHeader": [],
+  "macros": [],
+  "explorer": [],
+  "emptyState": [],
+  "textToolbarCommands": [],
+  "hide": {
+    "statusbar": [],
+    "leftRibbon": [],
+    "editorMenuItems": [],
+    "fileMenuItems": []
+  },
+  "spacing": 0,
+  "advancedToolbar": {
+    "rowHeight": 48,
+    "rowCount": 1,
+    "spacing": 0,
+    "buttonWidth": 48,
+    "columnLayout": false,
+    "mappedIcons": [],
+    "tooltips": false,
+    "heightOffset": 0
+  },
+  "spacingReset": true
+}
