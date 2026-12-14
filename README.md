@@ -2,7 +2,23 @@
 
 A self-contained **Ars Magica 5th Edition** starter vault for [Obsidian](https://obsidian.md), built around the standalone **Armarius** theme (14 House & Scriptorum sub-themes in Light and Dark mode, plus Dark Grimoire), illuminated manuscript embellishments, DataviewJS widgets, open-licensed Ars Magica symbols, and 21 ready-to-use Templater templates.
 
-> Created by **Apoapsis**. Open Ars Magica material ©1993–2024 Trident, Inc. d/b/a Atlas Games®, licensed under **CC-BY-SA 4.0**. See `Saga/Sources and Licences.md` for full attributions.
+> Created by **Apoapsis**. Open Ars Magica material ©1993–2024 Trident, Inc. d/b/a Atlas Games®, licensed under **CC-BY-SA 4.0**. See [LICENSE.md](LICENSE.md) and `Saga/Sources and Licences.md` for full attributions.
+
+---
+
+## Screenshots
+
+### Home Page (Scriptorum · Light)
+![Home Page — Scriptorum Light](docs/screenshots/01-home-scriptorum-light.png)
+
+### Covenant Sheet (House Bonisagus · Light) — Heraldry, Margin Gloss, Bookshelf & Wax Seal
+![Example Covenant — House Bonisagus Light](docs/screenshots/02-covenant-bonisagus-light.png)
+
+### Magus Sheet (House Tremere · Dark) — Hermetic Arts & Categorized Abilities
+![Magus Sheet — House Tremere Dark](docs/screenshots/03-magus-tremere-dark.png)
+
+### 14 House Sub-Themes (Light & Dark) + Dark Grimoire
+![House Sub-Themes Gallery](docs/screenshots/04-house-themes-gallery.png)
 
 ---
 
@@ -36,6 +52,10 @@ A self-contained **Ars Magica 5th Edition** starter vault for [Obsidian](https:/
 
 ## Licences & Attribution
 
-- **Open Ars Magica symbols & House summaries**: Based on the material for *Ars Magica*, ©1993–2024 Trident, Inc. d/b/a Atlas Games®, under **CC-BY-SA 4.0**.
-- **Heraldic charges**: Public-domain / CC0 drawings adapted from Wikimedia Commons (see `_armarius/art/charges/LICENSE.txt`).
+See [LICENSE.md](LICENSE.md) for full licence details:
+
+- **Vault templates, Armarius theme, scripts & Armarius-drawn artwork**: **GPL-3.0-only**, © 2026 **Apoapsis**.
+- **Open Ars Magica symbols & House summaries**: Based on the material for *Ars Magica*, ©1993–2024, licensed by Trident, Inc. d/b/a Atlas Games®, under **CC-BY-SA 4.0**.
+- **Heraldic charges**: Public-domain / CC0 1.0 drawings adapted from Wikimedia Commons.
+- **Ruined covenant icon**: **MIT**, after Phosphor Icons.
 - **Embedded fonts**: *EB Garamond*, *Uncial Antiqua*, *Cinzel*, and *Manufacturing Consent* under the **SIL Open Font License 1.1**.
