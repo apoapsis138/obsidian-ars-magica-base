@@ -1,6 +1,6 @@
 # Ars Magica Base — Obsidian Starter Vault
 
-A self-contained **Ars Magica 5th Edition** starter vault for [Obsidian](https://obsidian.md), built around the standalone **Armarius** theme (14 House & Scriptorum sub-themes in Light and Dark mode, plus Dark Grimoire), illuminated manuscript embellishments, DataviewJS widgets, open-licensed Ars Magica symbols, and 21 ready-to-use Templater templates.
+A self-contained **Ars Magica 5th Edition** starter vault for [Obsidian](https://obsidian.md), built around the standalone **[Armarius Obsidian Theme](https://github.com/apoapsis138/obsidian-armarius-theme)** — originally designed for **[Armarius](https://github.com/apoapsis138/Armarius)**, the *Ars Magica 5th Edition* Saga Manager — featuring 14 House & Scriptorum sub-themes in Light and Dark mode (plus Dark Grimoire), illuminated manuscript embellishments, DataviewJS widgets, open-licensed Ars Magica symbols, and 21 ready-to-use Templater templates.
 
 > Created by **Apoapsis**. Open Ars Magica material ©1993–2024 Trident, Inc. d/b/a Atlas Games®, licensed under **CC-BY-SA 4.0**. See [LICENSE.md](LICENSE.md) and `Saga/Sources and Licences.md` for full attributions.
 
