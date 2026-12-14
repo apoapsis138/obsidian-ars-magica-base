@@ -6,29 +6,29 @@ status: Moving
 movement: By dates
 lead: "[[The Millpond Nix]]"
 covenant: "[[Example Covenant]]"
-where: "[[The Alder Valley]]"
-raised: "Spring 1220"
+loc: "[[The Alder Valley]]"
+raised: Spring 1220
 involves: []
 position: 0
 delay: 0
 stages:
-  - title: "Lights above the mill"
-    clues: "The miller's boy swears the lights sing"
-    when: "Spring 1220"
-    happened: "The miller asks the covenant for help"
+  - title: Lights above the mill
+    clues: The miller's boy swears the lights sing
+    when: Spring 1220
+    happened: The miller asks the covenant for help
     otherwise: ""
     outcome: Happened
-  - title: "The millwheel stops"
-    clues: "The wheel stands still at midnight though the race runs full"
-    when: "Summer 1220"
-    happened: "The miller's daughter goes missing"
-    otherwise: "The nix is bargained with, and the wheel turns again"
+  - title: The millwheel stops
+    clues: The wheel stands still at midnight though the race runs full
+    when: Summer 1220
+    happened: The miller's daughter goes missing
+    otherwise: The nix is bargained with, and the wheel turns again
     outcome: ""
-  - title: "The daughter at the bottom of the pond"
-    clues: "Her voice in the race at dawn"
-    when: "Autumn 1220"
-    happened: "She is the nix's for seven years"
-    otherwise: "She comes home, changed"
+  - title: The daughter at the bottom of the pond
+    clues: Her voice in the race at dawn
+    when: Autumn 1220
+    happened: She is the nix's for seven years
+    otherwise: She comes home, changed
     outcome: ""
 tags:
   - ars/story

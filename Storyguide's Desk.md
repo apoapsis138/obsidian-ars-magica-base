@@ -78,7 +78,7 @@ actions:
 ## Stories in Play
 
 ```dataview
-TABLE WITHOUT ID file.link AS "Story", story_kind AS "Kind", status AS "State", lead AS "Lead", where AS "Where"
+TABLE WITHOUT ID file.link AS "Story", story_kind AS "Kind", status AS "State", lead AS "Lead", loc AS "Where"
 FROM "Play/Stories"
 WHERE type = "story" AND status != "Told" AND status != "resolved"
 SORT story_kind ASC, file.name ASC

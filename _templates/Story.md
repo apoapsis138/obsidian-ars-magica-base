@@ -27,7 +27,7 @@ status: Waiting
 movement: <% movement %>
 lead: <% lead %>
 covenant: <% covenant %>
-where: <% where %>
+loc: <% loc %>
 raised: "<% now.season %> <% now.year %>"
 involves: []
 position: 0
